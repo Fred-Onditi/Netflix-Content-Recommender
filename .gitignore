@@ -1,0 +1,10 @@
+# Ignore local python cache files
+__pycache__/
+*.pyc
+
+# Ignore massive model binaries (too large for standard GitHub)
+models/
+*.pkl
+
+# Ignore temporary checkpoint files
+.ipynb_checkpoints/
